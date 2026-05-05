@@ -81,5 +81,10 @@ def solve_lpp(data: dict):
     return {
         "status": str(status),
         "results": results,
-        "steps": clean_steps
+        "steps": clean_steps,
+        "input": {
+                "A": A.tolist(),
+                "b": b.tolist(),
+                "c": c.tolist()
+        }
     }
